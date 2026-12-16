@@ -1,0 +1,4 @@
+build/
+reports/
+lib/*.jar
+*.class
